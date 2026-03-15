@@ -1,0 +1,3 @@
+/data/gyuyeonlim/AutoConnect/train/trainer.py:112: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  self.scheduler.step()
+slurmstepd-n03: error: *** JOB 120031 ON n03 CANCELLED AT 2026-03-11T21:53:30 ***

@@ -1,0 +1,21 @@
+Traceback (most recent call last):
+  File "/data/gyuyeonlim/AutoConnect/main.py", line 31, in <module>
+    main()
+  File "/data/gyuyeonlim/AutoConnect/main.py", line 27, in main
+    trainer.train(n_iterations=args.iterations)
+  File "/data/gyuyeonlim/AutoConnect/train/trainer.py", line 101, in train
+    samples, sp_stats = self_play.run(self.n_self_play_games)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/gyuyeonlim/AutoConnect/train/self_play.py", line 66, in run
+    samples, stats = self.generate_game()
+                     ^^^^^^^^^^^^^^^^^^^^
+  File "/data/gyuyeonlim/AutoConnect/train/self_play.py", line 32, in generate_game
+    policy_dict, root = mcts.search(env)
+                        ^^^^^^^^^^^^^^^^
+  File "/data/gyuyeonlim/AutoConnect/model/mcts.py", line 52, in search
+    _, _, done, _ = env_copy.step(action_key)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/gyuyeonlim/AutoConnect/env/shisen_env.py", line 75, in step
+    r1, c1, r2, c2 = action
+    ^^^^^^^^^^^^^^
+ValueError: too many values to unpack (expected 4)
